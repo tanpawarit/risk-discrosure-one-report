@@ -1,0 +1,38 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                   rv30   R-squared:                       0.127
+Model:                            OLS   Adj. R-squared:                  0.096
+Method:                 Least Squares   F-statistic:                     2.684
+Date:                Tue, 28 Apr 2026   Prob (F-statistic):           0.000906
+Time:                        20:17:19   Log-Likelihood:                 1111.5
+No. Observations:                 401   AIC:                            -2193.
+Df Residuals:                     386   BIC:                            -2133.
+Df Model:                          14                                         
+Covariance Type:                  HC1                                         
+=================================================================================================
+                                    coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------------
+const                             0.0715      0.013      5.432      0.000       0.046       0.097
+risk_density_z                   -0.0013      0.001     -1.872      0.061      -0.003    6.27e-05
+novelty_z                         0.0001      0.001      0.165      0.869      -0.001       0.002
+concrete_z                       -0.0015      0.001     -1.354      0.176      -0.004       0.001
+log_mktcap                       -0.0024      0.001     -4.073      0.000      -0.004      -0.001
+sector_Communication Services     0.0086      0.004      2.356      0.018       0.001       0.016
+sector_Consumer Cyclical         -0.0020      0.002     -0.870      0.384      -0.006       0.002
+sector_Consumer Defensive         0.0042      0.004      1.190      0.234      -0.003       0.011
+sector_Energy                     0.0038      0.003      1.261      0.207      -0.002       0.010
+sector_Financial Services         0.0027      0.003      0.946      0.344      -0.003       0.008
+sector_Healthcare                -0.0005      0.004     -0.135      0.892      -0.007       0.007
+sector_Industrials                0.0042      0.003      1.421      0.155      -0.002       0.010
+sector_Real Estate               -0.0014      0.002     -0.621      0.535      -0.006       0.003
+sector_Technology                 0.0064      0.005      1.325      0.185      -0.003       0.016
+sector_Utilities                  0.0046      0.004      1.049      0.294      -0.004       0.013
+==============================================================================
+Omnibus:                      346.607   Durbin-Watson:                   2.042
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             8435.944
+Skew:                           3.600   Prob(JB):                         0.00
+Kurtosis:                      24.285   Cond. No.                         297.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC1)
